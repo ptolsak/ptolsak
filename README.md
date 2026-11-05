@@ -9,5 +9,5 @@
 
    　  　　　    　 　　 　![](https://komarev.com/ghpvc/?username=ptolsak&color=a98aa8&label=hi+everyone&base=138)
  
-                                     -> [read4moreinfo](https://fluffle.cc__) <-
+                                     -> [read4moreinfo](https://fluffle.cc/msak__) <-
 <br/><br>
