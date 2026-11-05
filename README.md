@@ -1,9 +1,13 @@
-　　　　　　　　　　　　　　　　　　　　　　　　　　　　![](https://komarev.com/ghpvc/?username=clericbyers&color=909090&label=hi+everyone&base=98)
-<p align="center"><img width="300" height="236" alt="ezgif-5b8e3d0bef968be9" src="https://github.com/user-attachments/assets/93c3df35-9e9e-4f18-aac9-f15016a94bfc" /></p>
 
-<p align="center">    ꒰ྀི　　　ed　　ᵒʳ　　lils　　♡</p>
-<p align="center">ᵒʳ ʲᵘˢᵗ ᵖᵒⁿʸ ⁿᵃᵐᵉ ᵎ [ ᵉ.ᵍ. ⁻ ᵐᵃˢᵒⁿ ᵒʳ ᵐˢᵃᵏ ᶦᶠ ᵘˢᶦⁿᵍ ᵃ ᵐˢᵃᵏ ᵖᵒⁿʸ ᵎ ]</p>
-  
-<p align="center"> ˚　　　any　　་།࣭ ࣭ ͜　　　prns　　　( ´ ω ` )</p>
+<img src="https://github.com/user-attachments/assets/59a76bb6-69e8-485c-94f1-39ce1a2684dd" align="left" width="400" alt="Alt text">
+<br/><br><br>
 
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀->⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[🇮​​🇳​​🇫​​🇴​](https://fluffle.cc/msak__)⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀<-
+                                       ed 　 ,  　lily 　 or  　 msak　 ♡
+
+                                                 any ㅤ  𓈒 ꒪   prns   (´ ω ` )
+
+
+   　  　　　    　 　 　 　 　 　 　![](https://komarev.com/ghpvc/?username=ptolsak&color=a98aa8&label=hi+everyone&base=138)
+ 
+                                                   -> [read4moreinfo](https://fluffle.cc__) <-
+<br/><br>
