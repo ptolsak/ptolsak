@@ -17,7 +17,7 @@
 
                                                   ( ;´ - `;)
 
-                             -> [read4moreinfo](https://fluffle.cc/msak__) <-
+                             -> [read4moreinfo](https://rentry.org/msakk__) <-
 
    　  　　　    　 　　 　![](https://komarev.com/ghpvc/?username=ptolsak&color=a98aa8&label=♡♡♡&base=138)
  
