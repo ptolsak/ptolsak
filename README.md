@@ -2,7 +2,6 @@
 <img src="https://github.com/user-attachments/assets/59a76bb6-69e8-485c-94f1-39ce1a2684dd" align="left" width="400" alt="Alt text">
 <br/><br><br>
 
-                                🎄      decorate my [tree](https://decomytree.net/t/WKDSpZ) !!
           
                              𝓮d 　 ,  　ℓily 　 or  　 ๓sak　 ♡
 
