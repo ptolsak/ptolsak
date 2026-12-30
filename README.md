@@ -7,7 +7,7 @@
           
                              𝓮d 　 ,  　ℓily 　 or  　 ๓sak　 ♡
 
-                                           [rentry](https://rentry.org/msakk__)   (´ ω ` )
+                                           [fluffle](https://fluffle.cc/msak__)   (´ ω ` )
 
 
                                        ᵗʰᵉʳᵉ ⁱˢ ᵃ ʰᵒˡᵉ ⁱⁿˢⁱᵈᵉ ᵐʸ ʰᵉᵃʳᵗ
